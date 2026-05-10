@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(netstat -ano)",
+      "Bash(tasklist *)",
+      "Bash(taskkill *)",
+      "WebSearch",
+      "Bash(npm --version)",
+      "Bash(yt-dlp --version)",
+      "Bash(npm config *)",
+      "Bash(ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ npm rebuild *)",
+      "Bash(node *)",
+      "Bash(ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ npm_config_electron_mirror=https://npmmirror.com/mirrors/electron/ force_no_cache=true node *、)",
+      "Bash(npx tsc *)",
+      "Bash(npx vite *)",
+      "Bash(rm -rf /c/Users/Administrator/Desktop/cc-ws/good-video/dist-electron)",
+      "Bash(rm -rf /c/Users/Administrator/Desktop/cc-ws/good-video/dist)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:5173)",
+      "Bash(cross-env VITE_DEV_SERVER_URL=http://127.0.0.1:5173 npx electron .)",
+      "Bash(npm ls *)",
+      "Bash(npx cross-env *)",
+      "Bash(curl *)",
+      "Bash(npx playwright *)",
+      "Read(//c/Program Files/Google/Chrome/Application/**)",
+      "Read(//c/Program Files \\(x86\\)/Google/Chrome/Application/**)",
+      "Bash(tsx *)",
+      "Bash(npx tsx *)",
+      "Bash(tsc -p tsconfig.node.json)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
